@@ -1,0 +1,115 @@
+/* Container & Layout */
+.app-container {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.store-header {
+  text-align: center;
+  margin-bottom: 30px;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Cart & Status */
+.cart-status {
+  font-size: 1.2rem;
+  margin: 15px 0;
+}
+
+.dynamic-message {
+  margin-left: 10px;
+  font-style: italic;
+  color: #666;
+}
+
+/* Buttons */
+.btn {
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-reset {
+  background-color: #ff4757;
+  color: white;
+  border: none;
+}
+
+.btn-filter {
+  background-color: #f1f2f6;
+}
+
+.btn-filter.active {
+  background-color: #2f3542;
+  color: white;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* Product Card */
+.product-card {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card.out-of-stock {
+  background-color: #fcfcfc;
+  opacity: 0.8;
+}
+
+.premium-badge {
+  color: #d4af37;
+  font-weight: bold;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.stock-status {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.add-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  background-color: #007bff;
+}
+
+.add-btn.added {
+  background-color: #2ed573;
+}
+
+.add-btn:disabled {
+  background-color: #ced4da;
+  cursor: not-allowed;
+}
